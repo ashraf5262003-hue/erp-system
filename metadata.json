@@ -1,0 +1,6 @@
+{
+  "name": "ERP SANABEL",
+  "description": "نظام محاسبي متكامل للشركات الصغيرة والمتوسطة متوافق مع هيئة الزكاة والضريبة والجمارك (ZATCA) ومدعوم بمساعد مالي ذكي بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
